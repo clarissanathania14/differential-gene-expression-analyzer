@@ -47,6 +47,7 @@ The dataset contains 12 RNA-seq samples derived from estrogen receptor-positive 
 Each condition consists of three biological replicates.
 
 **Dataset source:** https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE231397
+https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE118719
 
 The application also caters to other bulk RNA-seq datasets containing raw gene-count matrices and appropriate sample metadata.
 
