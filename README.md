@@ -47,9 +47,15 @@ The dataset contains 12 RNA-seq samples derived from estrogen receptor-positive 
 Each condition consists of three biological replicates.
 
 **Dataset source:** https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE231397
-https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE118719
 
-The application also caters to other bulk RNA-seq datasets containing raw gene-count matrices and appropriate sample metadata.
+The application also caters to other bulk RNA-seq datasets containing raw gene-count matrices and appropriate sample metadata. To demonstrate the generalizability on external clinical datasets, which are separate from the dataset used to build the tool, another example is provided using GSE118719, obtained from NCBI-GEO.
+**Study:** *Transcriptomic Profiling of Nasopharyngeal Carcinoma and Normal Control Samples*
+
+Sequenced on the Illumina HiSeq 4000, the dataset contains 11 human bulk RNA-seq biopsy samples divided into two clinical groups:
+- Nasopharyngeal carcinoma (NPC) tissue (7 samples)
+- Normal nasopharyngeal mucosal control tissue (4 samples).
+
+**Dataset source:** https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE118719
 
 ## 4. Software and R Packages Utilized
 
