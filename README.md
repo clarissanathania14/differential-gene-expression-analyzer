@@ -67,6 +67,7 @@ The dataset contains 16 RNA-seq samples derived from primary human airway smooth
 - Dexamethasone (glucocorticosteroid) (1 μM for 18 h)
 - Combined dexamethasone and albuterol treatment (18 h)
 - Each condition consists of three biological replicates.
+
 **Dataset source:** https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52778
 
 **If you want to upload your own dataset, please have your own metadata ready before inputting your own dataset**
