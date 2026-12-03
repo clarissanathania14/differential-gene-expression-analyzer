@@ -57,6 +57,18 @@ Sequenced on the Illumina HiSeq 4000, the dataset contains 11 human bulk RNA-seq
 
 **Dataset source:** https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE118719
 
+Additional Dataset:
+**Study:** *Human Airway Smooth Muscle Transcriptome Changes in Response to Asthma
+Medications*
+The dataset contains 16 RNA-seq samples derived from primary human airway smooth muscle
+(HASM) cells across four donor cell lines, divided into four experimental conditions:
+- Untreated control (analogous to the vehicle/baseline reference group)
+- Albuterol (β2-agonist) (1 μM for 18 h)
+- Dexamethasone (glucocorticosteroid) (1 μM for 18 h)
+- Combined dexamethasone and albuterol treatment (18 h)
+- Each condition consists of three biological replicates.
+**Dataset source:** https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52778
+
 ## 4. Software and R Packages Utilized
 
 The application was developed in **Rstudio** using **R** in and the following packages:
