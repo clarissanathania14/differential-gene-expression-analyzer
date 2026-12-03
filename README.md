@@ -70,7 +70,8 @@ The dataset contains 16 RNA-seq samples derived from primary human airway smooth
 
 **Dataset source:** https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52778
 
-**If you want to upload your own dataset, please have your own metadata ready before inputting your own dataset**
+**If you want to upload your own dataset, please have your own metadata ready before inputting your own dataset** or using the **metadata.R**
+
 You may use the code in this **link:** https://github.com/clarissanathania14/differential-gene-expression-analyzer/blob/main/metadata.R
 
 ## 4. Software and R Packages Utilized
