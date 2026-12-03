@@ -83,7 +83,7 @@ Before performing differential gene expression analysis, users must prepare a **
 
 To simplify this process, we have developed a companion application called **Universal Metadata Maker**, which allows users to assign individual samples to their corresponding experimental conditions and automatically generate a metadata file without manually writing R code.
 
-**Access the application here: [Universal Metadata Maker](INSERT_METADATA_MAKER_LINK_HERE)**
+**Access the application here: [Universal Metadata Maker](https://github.com/clarissanathania14/differential-gene-expression-analyzer/blob/main/metadata.R)**
 
 #### How to Generate Your Metadata File
 
