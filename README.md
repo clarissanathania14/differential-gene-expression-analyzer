@@ -31,7 +31,7 @@ Additional features include:
 - Providing simple interpretations for each analysis output
 - Downloading differential expression tables, normalized counts, and visualizations
 
-## 3. Dataset
+## 3. Dataset & Metadata
 
 The application is developed and demonstrated using **GSE231397**, obtained from the National Center for Biotechnology Information (NCBI) Gene Expression Omnibus (GEO).
 
@@ -68,6 +68,8 @@ The dataset contains 16 RNA-seq samples derived from primary human airway smooth
 - Combined dexamethasone and albuterol treatment (18 h)
 - Each condition consists of three biological replicates.
 **Dataset source:** https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52778
+
+**If you want to upload your own dataset, please have your own metadata ready before inputting your own dataset**
 
 ## 4. Software and R Packages Utilized
 
