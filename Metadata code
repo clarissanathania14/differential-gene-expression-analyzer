@@ -1,0 +1,26 @@
+
+# Generate a blank metadata template
+
+metadata <- data.frame(
+  sample_id = character(),
+  condition = character()
+)
+
+# Save the template
+write.csv(
+  metadata,
+  "metadata_template.csv",
+  row.names = FALSE
+)
+
+# Check your working directory
+getwd()
+write.csv(
+  metadata,
+  file.choose() # Not valid as a write destination
+)
+write.csv(
+  metadata,
+  file = "metadata_template.csv",
+  row.names = FALSE
+)
