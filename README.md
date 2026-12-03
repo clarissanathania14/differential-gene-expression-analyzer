@@ -73,32 +73,6 @@ The dataset contains 16 RNA-seq samples derived from primary human airway smooth
 **If you want to upload your own dataset, please have your own metadata ready before inputting your own dataset**
 You may use this code:
 
-metadata <- data.frame(
-  sample_id = paste0("GSM", 1275862:1275877),
-  condition = rep(
-    c("Untreated", "Dexamethasone",
-      "Albuterol", "Albuterol_Dexamethasone"),
-    times = 4
-  )
-)
-
-write.csv(
-  metadata,
-  "GSE52778_metadata.csv",
-  row.names = FALSE
-)
-write.csv(
-  metadata,
-  "GSE52778_metadata.csv",
-  row.names = FALSE
-)
-getwd()
-write.csv(
-  metadata,
-  "C:/Users/**your working directory**/Downloads/GSE52778_metadata.csv",
-  row.names = FALSE
-)
-
 ## 4. Software and R Packages Utilized
 
 The application was developed in **Rstudio** using **R** in and the following packages:
